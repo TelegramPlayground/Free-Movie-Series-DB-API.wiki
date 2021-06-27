@@ -8,3 +8,5 @@ Some are more interesting or useful than others, but it should give you a bit of
 ## Telegram Bots
    - [IMDbOT](https://t.me/IMDbOT)
    - [UniBorg](https://github.com/SpEcHiDe/UniBorg/blob/master/stdplugins/imdb.py)
+   - [TheUserGe](https://github.com/UsergeTeam/Userge-Plugins/blob/master/plugins/imdb.py)
+
