@@ -2,7 +2,7 @@ There are three API endpoints, hosted on free servers!
 
 # API ONE
 
- http://betterimdbot.herokuapp.com/
+https://i-m-d-b.herokuapp.com/docs/
 
 Limitations
 
