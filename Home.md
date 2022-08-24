@@ -10,7 +10,6 @@ Limitations
 
 👉 api is hosted on heroku.com
 
-👉 Open Source ❤️
 
 
 # API TWO
