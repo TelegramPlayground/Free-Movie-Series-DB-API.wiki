@@ -18,6 +18,7 @@ Limitations
 https://search.imdbot.workers.dev/
 
 Get Trailer Information, from an IMDb Title: http://media.imdbot.workers.dev/tt6067752 [This only works for Telegram Users]
+Get Poster Information of an IMDb Title: https://photo.imdbot.workers.dev/tt6067752 [This only works for Telegram Users]
 
 Search the sources where a specific movie / show is streaming: https://justwatch.imdbot.workers.dev/?q=Niram&L=en_IN
 
