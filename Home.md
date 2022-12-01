@@ -1,6 +1,6 @@
 There are three API endpoints, hosted on free servers!
 
-# API ONE
+# API ON
 
 https://i-m-d-b.herokuapp.com/docs/
 
